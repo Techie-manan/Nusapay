@@ -40,7 +40,7 @@ export default function Homepage() {
         />
 
         <SplitText
-          text="The First Cross-Chain Cross Border Payment using Hyperlane on Core"
+          text="Global Payroll, Settled in Seconds. Powered by Stellar Blockchain"
           className="text-2xl mb-3 font-semibold text-center"
           delay={75}
           duration={0.1}

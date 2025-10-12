@@ -256,10 +256,10 @@ const Threads: React.FC<ThreadsProps> = ({
 
   // Don't render on server side to prevent hydration mismatch
   if (!isClient) {
-    return <div className="threads-container" {...rest} />;
+    return <div className="threads-container" suppressHydrationWarning {...rest} />;
   }
 
-  return <div ref={containerRef} className="threads-container" {...rest} />;
+  return <div ref={containerRef} className="threads-container" suppressHydrationWarning {...rest} />;
 };
 
-export default Threads; 
+export default Threads;

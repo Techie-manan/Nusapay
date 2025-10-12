@@ -88,6 +88,14 @@ function CheckoutForm({ amount, currency, onSuccess, onError, payrollData }: Str
 }
 
 export default function StripeCheckout(props: StripeCheckoutProps) {
+  if (!process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY || process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY.includes('your')) {
+    return (
+      <div className="text-red-400 text-center p-4">
+        Stripe not configured. Please set a valid NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY in .env
+      </div>
+    )
+  }
+
   return (
     <Elements stripe={stripePromise}>
       <CheckoutForm {...props} />

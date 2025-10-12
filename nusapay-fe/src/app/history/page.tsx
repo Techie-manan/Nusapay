@@ -10,14 +10,14 @@ import { motion, AnimatePresence } from 'framer-motion'
 
 export default function PayrollHistoryPage() {
   const { isConnected } = useWallet()
-  const { 
-    transactions, 
-    loading, 
-    error, 
-    lastUpdated, 
-    refreshHistory 
+  const {
+    transactions,
+    loading,
+    error,
+    lastUpdated,
+    refreshHistory
   } = useTransactionHistory()
-  
+
   const [expandedRows, setExpandedRows] = useState<Set<string>>(new Set())
   const [selectedTransaction, setSelectedTransaction] = useState<any>(null)
   const [isPopupOpen, setIsPopupOpen] = useState(false)
@@ -59,14 +59,14 @@ export default function PayrollHistoryPage() {
     return `${address.slice(0, 6)}...${address.slice(-4)}`
   }
 
-  const isRpcError = error?.includes('SSL handshake failed') || 
+  const isRpcError = error?.includes('SSL handshake failed') ||
                     error?.includes('HTTP request failed') ||
                     error?.includes('525') ||
                     error?.includes('rpc.test2.btcs.network')
 
   if (!isConnected) {
     return (
-      <div className="relative min-h-screen overflow-hidden">
+      <div className="relative min-h-screen overflow-hidden" suppressHydrationWarning>
         <div className="fixed inset-0 z-0">
           <Threads color={[0.04, 0.33, 0.39]} amplitude={1} distance={0} enableMouseInteraction={true} />
         </div>
@@ -83,7 +83,7 @@ export default function PayrollHistoryPage() {
   }
 
   return (
-    <div className="relative min-h-screen overflow-hidden">
+    <div className="relative min-h-screen overflow-hidden" suppressHydrationWarning>
       <div className="fixed inset-0 z-0">
         <Threads color={[0.04, 0.33, 0.39]} amplitude={1} distance={0} enableMouseInteraction={true} />
       </div>
@@ -132,7 +132,7 @@ export default function PayrollHistoryPage() {
                 <div className="flex-1">
                   <h3 className="text-yellow-300 font-semibold mb-2">Network Connection Issue</h3>
                   <p className="text-yellow-200 text-sm mb-3">
-                    We're experiencing temporary issues connecting to the blockchain network. 
+                    We're experiencing temporary issues connecting to the blockchain network.
                     This is likely due to server maintenance or network congestion.
                   </p>
                   <div className="text-yellow-200 text-sm space-y-1">
