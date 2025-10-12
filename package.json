@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "forge-std": "github:foundry-rs/forge-std",
+    "stellar-sdk": "^13.3.0"
+  }
+}

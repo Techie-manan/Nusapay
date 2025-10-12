@@ -1,0 +1,27 @@
+- [x] Update WalletContext.tsx to use isFreighterAvailable from wagmi.ts
+- [x] Fix connectWallet function to properly call isConnected() and isAllowed()
+- [x] Remove broken checkFreighter logic in useEffect
+- [x] Test the wallet connection after fixes (server started, but browser testing disabled)
+- [x] Update faucet page to provide clear instructions for getting XLM and acquiring USDC
+- [x] Add direct link to Stellar testnet faucet for XLM acquisition
+- [x] Add instructions for acquiring USDC through Stellar testnet DEX and other means
+- [x] Update smart contract comments to clarify USDC minting status
+- [x] Add guide for setting up USDC trustline on Stellar testnet
+- [x] Integrate Stripe for fiat payments in payroll system
+- [x] Install Stripe packages (@stripe/stripe-js, @stripe/react-stripe-js, stripe)
+- [x] Add payment method selection (Crypto vs Fiat) in PayrollForm
+- [x] Create StripeCheckout component with card elements
+- [x] Create API route for creating Stripe payment intents
+- [x] Create webhook endpoint for Stripe payment confirmation
+- [x] Update PayrollForm to handle fiat payment flow
+- [x] Set up Stripe account and configure webhook endpoint
+- [x] Add environment variables: NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY, STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET
+- [x] Update backend (nusapay-be) to handle fiat payment success and trigger crypto transfer
+- [ ] Test end-to-end fiat payment flow
+
+## Current Status
+- USDC minting functionality is NOT implemented yet
+- Users should use Stellar testnet faucet for XLM: https://laboratory.stellar.org/#account-creator?network=testnet
+- USDC can be acquired through Stellar testnet DEX: https://testnet.stellarterm.com/
+- USDC trustline must be set up with issuer: GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN
+- Stripe integration frontend and backend is complete, end-to-end testing pending

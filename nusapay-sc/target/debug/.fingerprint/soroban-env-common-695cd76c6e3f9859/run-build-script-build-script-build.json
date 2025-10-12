@@ -1,0 +1,1 @@
+{"rustc":7868289081541623310,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[12378866105721503042,"build_script_build",false,14097933108981262318]],"local":[{"RerunIfChanged":{"output":"debug\\build\\soroban-env-common-695cd76c6e3f9859\\output","paths":["build.rs"]}}],"rustflags":[],"config":0,"compile_kind":0}
